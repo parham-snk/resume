@@ -1,0 +1,14 @@
+{
+  "fa": {
+    "navbar": {
+      "home": "خانه",
+      "call": "تماس"
+    }
+  },
+  "eng": {
+    "navbar": {
+      "home": "home",
+      "call": "call"
+    }
+  }
+}
