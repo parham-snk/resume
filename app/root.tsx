@@ -12,6 +12,10 @@ import "./app.css";
 import { ThemeProvider } from "./contexts/theme";
 import Navbar from "./components/navbar/navbar";
 import { LanguageContextProvider } from "./contexts/language";
+import Lenis from "lenis";
+import { useEffect } from "react";
+import { Canvas } from "@react-three/fiber";
+import Scroll from "./components/scroll/scroll";
 
 export const links: Route.LinksFunction = () => [
   { rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -27,6 +31,15 @@ export const links: Route.LinksFunction = () => [
 ];
 
 export function Layout({ children }: { children: React.ReactNode }) {
+
+  useEffect(() => {
+    const lenis = new Lenis({
+      autoRaf: true,
+      duration: 1.2,
+    });
+
+    return () => lenis.destroy();
+  }, []);
   return (
     <html lang="en">
       <head>
@@ -35,12 +48,14 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Meta />
         <Links />
       </head>
-      <body className="antialiased">
+      <body className="antialiased ">
         <LanguageContextProvider>
 
 
           <ThemeProvider >
 
+            
+            <Scroll />
             <Navbar />
             {children}
             <ScrollRestoration />

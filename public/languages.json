@@ -1,14 +1,54 @@
 {
   "fa": {
+    "lang": "fa",
     "navbar": {
       "home": "خانه",
       "call": "تماس"
+    },
+    "home": {
+      "hero": {
+        "title": "سلام",
+        "name": "من پرهام سنجانکی هستم",
+        "skills": " وب  |  موبایل |  دسکتاپ",
+        "coder": "توسعه دهنده",
+        "whyme": "چرا من ؟",
+        "call": "تماس"
+      },
+      "why": {
+        "optimize": {
+          "title": "بهینگی",
+          "body": "رسیدن به عملکرد بهتر با حداقل مصرف منابع، کاهش پیچیدگی و حفظ کیفیت و قابلیت نگهداری نرم‌افزار"
+        }
+      },
+      "technologies": {
+        "header": "و تجربه کار با بیش از 10 تکنولوژی روز دنیا"
+      }
     }
   },
   "eng": {
+    "lang": "eng",
     "navbar": {
       "home": "home",
       "call": "call"
+    },
+    "home": {
+      "hero": {
+        "title": "Hi",
+        "name": "I'm Parham Sanjanaki",
+        "skills": " Web  |  Mobile  |  Desktop ",
+        "coder": "developer",
+        "whyme": "why me ?",
+        "call": "call"
+      },
+      "why": {
+        "optimize": {
+          "title": "optimize",
+          "body": "lorem ipsumelorem ipsumelorem ipsumelorem ipsumelorem ipsumelorem ipsumelorem ipsumelorem ipsumelorem ipsumelorem ipsumelorem ipsume"
+        }
+      },
+      "technologies": {
+        "header": "and experience working with over 10 cutting-edge global technologies"
+      }
     }
   }
 }
