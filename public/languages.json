@@ -3,7 +3,8 @@
     "lang": "fa",
     "navbar": {
       "home": "خانه",
-      "call": "تماس"
+      "call": "تماس",
+      "portfolio":"نمونه کارها"
     },
     "home": {
       "hero": {
@@ -29,7 +30,8 @@
     "lang": "eng",
     "navbar": {
       "home": "home",
-      "call": "call"
+      "call": "call",
+       "portfolio":"portfolio"
     },
     "home": {
       "hero": {

@@ -11,7 +11,7 @@ export default function SwitchLanguageBTN() {
         type="button"
         className="flex items-center justify-center gap-2
     rounded-full border border-gray-400 dark:border-white/10
-    bg-white dark:bg-dark-surface dark:text-white
+    bg-white/50 dark:bg-dark-surface/50 backdrop-blur-xl dark:text-white
     px-3 py-2 cursor-pointer"
       >
         <MdLanguage size={16} />
