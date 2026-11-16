@@ -49,19 +49,19 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Meta />
         <Links />
       </head>
-      <body className="antialiased ">
+      <body className="  ">
         <LanguageContextProvider>
 
 
           <ThemeProvider >
+            <div className=" antialiased   w-screen flex justify-center items-center max-w-[1600px] relative">
+              <Cursor />
+              <Scroll />
 
-            <Cursor />
-            <Scroll />
-
-            <Navbar />
-            {children}
-            <ScrollRestoration />
-            <Scripts />
+              <Navbar />
+              {children}
+              <ScrollRestoration />
+              <Scripts /></div>
           </ThemeProvider>
         </LanguageContextProvider>
       </body>

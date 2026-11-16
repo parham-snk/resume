@@ -56,10 +56,9 @@ const A = ({
       className={`absolute left-1/2 -translate-x-1/2 z-10
         w-fit h-fit border rounded-full box-content -mt-4
         border-dark-border/80 transition-all
-        ${
-          active
-            ? "bg-black text-white dark:bg-white dark:text-black"
-            : "bg-white text-black dark:bg-dark-background dark:text-white"
+        ${active
+          ? "bg-black text-white dark:bg-white dark:text-black"
+          : "bg-white text-black dark:bg-dark-background dark:text-white"
         }`}
       style={{ top: `${top}%` }}
     >
@@ -112,7 +111,7 @@ const Scroll = () => {
 
   return (
     <div
-      className="w-2 h-1/2 fixed top-1/4 right-10 z-50
+      className="w-2 h-1/2 fixed top-1/4 right-5 z-40
       bg-white dark:bg-dark-background
       border border-dark-border/50 rounded-full"
     >
@@ -131,6 +130,7 @@ const Scroll = () => {
           />
         ))}
       </div>
+
     </div>
   );
 };

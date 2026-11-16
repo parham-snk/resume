@@ -57,7 +57,7 @@ const LanguageContextProvider = (props: { children: any }) => {
 
   }, [])
   return (
-    <LanguageContext.Provider value={{
+    <LanguageContext.Provider  value={{
       language, setLanguage, langPack
     }}>
       {props.children}

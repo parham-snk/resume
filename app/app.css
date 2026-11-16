@@ -30,6 +30,7 @@ body {
 * {
   user-select: none !important;
   cursor: none !important;
+  scrollbar-width: none !important;
 }
 
 ::-webkit-scrollbar {

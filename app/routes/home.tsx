@@ -1,4 +1,3 @@
-
 import Wrapper from "~/components/wrapper";
 import type { Route } from "./+types/home";
 import { useContext } from "react";
@@ -46,13 +45,13 @@ export default function Home() {
       {/* Hero */}
       <section className="w-full max-w-[1600px] min-h-screen flex flex-col justify-center items-center text-black dark:text-white">
         <div className="flex flex-row gap-2 items-center justify-around">
-          <div className="flex flex-col justify-center items-center gap-3 text-center z-10">
+          <div className="flex flex-col justify-center items-center gap-3 text-center z-10 relative">
 
             <h1 className="font-bold text-5xl">
               {language?.home?.hero.title}
             </h1>
 
-            <h1 className="text-3xl">
+            <h1 className="text-3xl mb-5">
               {language?.home?.hero.name}
             </h1>
 
@@ -68,7 +67,7 @@ export default function Home() {
               <p>{language?.home?.hero.coder}</p>
             )}
           </div>
-          <img src="/avatar.png" alt="" className="h-120 absolute -ml-100 z-0"/>
+          <img src="/avatar.png" alt="" className="h-120 absolute -ml-100 moz rtl:-ml-110 z-0 [@supports(-moz-appearance:none)]:left-[52%]"/>
         </div>
 
 

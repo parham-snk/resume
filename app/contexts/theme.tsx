@@ -16,7 +16,7 @@ const ThemeProvider = (props: any) => {
   useEffect(() => {
     const theme: "light" | "dark" | null = localStorage.getItem("theme")
     console.log(theme)
-    if (theme != undefined) {
+    if (theme != "undefined") {
       if (theme == "dark") return setIsDark(true);
       setIsDark(false)
     } else {
@@ -32,15 +32,21 @@ const ThemeProvider = (props: any) => {
   useEffect(() => {
 
     if (isDark != null) {
-      if (isDark) return localStorage.setItem("theme", "dark");
-      localStorage.setItem("theme", "light")
+      if (isDark) {
+        localStorage.setItem("theme", "dark")
+        document.body.style.background="#09090B"
+      } else {
+        localStorage.setItem("theme", "light")
+        document.body.style.background="white"
+      }
+
     }
   }, [isDark])
 
 
 
   return <ThemeContext.Provider value={{ isDark, setIsDark }}>
-    <div className={isDark ? "dark" : ""}>
+    <div className={`w-screen h-full flex justify-center items-center    ${isDark ? "dark" : ""}`}>
       {
         props?.children
       }
