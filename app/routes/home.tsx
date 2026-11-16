@@ -46,7 +46,7 @@ export default function Home() {
       {/* Hero */}
       <section className="w-full max-w-[1600px] min-h-screen flex flex-col justify-center items-center text-black dark:text-white">
         <div className="flex flex-row gap-2 items-center justify-around">
-          <div className="flex flex-col justify-center items-center gap-3 text-center">
+          <div className="flex flex-col justify-center items-center gap-3 text-center z-10">
 
             <h1 className="font-bold text-5xl">
               {language?.home?.hero.title}

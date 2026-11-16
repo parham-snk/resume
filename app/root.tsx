@@ -16,6 +16,7 @@ import Lenis from "lenis";
 import { useEffect } from "react";
 import { Canvas } from "@react-three/fiber";
 import Scroll from "./components/scroll/scroll";
+import Cursor from "./components/cursor/cursor";
 
 export const links: Route.LinksFunction = () => [
   { rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -54,8 +55,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
 
           <ThemeProvider >
 
-            
+            <Cursor />
             <Scroll />
+
             <Navbar />
             {children}
             <ScrollRestoration />

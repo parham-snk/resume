@@ -24,8 +24,14 @@ body {
   @media (prefers-color-scheme: dark) {
     color-scheme: dark;
   }
+
 }
 
-::-webkit-scrollbar{
+* {
+  user-select: none !important;
+  cursor: none !important;
+}
+
+::-webkit-scrollbar {
   display: none;
 }
