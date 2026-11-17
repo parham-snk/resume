@@ -4,7 +4,7 @@
     "navbar": {
       "home": "خانه",
       "call": "تماس",
-      "portfolio":"نمونه کارها"
+      "portfolio": "نمونه کارها"
     },
     "home": {
       "hero": {
@@ -23,6 +23,92 @@
       },
       "technologies": {
         "header": "و   آشنا به  بیش از 10 تکنولوژی روز دنیا"
+      },
+      "services": {
+        "header": "چه کارهایی انجام میدم",
+        "items": [
+          {
+            "title": "وب‌اپلیکیشن",
+            "body": "سایت و پنل‌های مدیریتی سریع و ریسپانسیو با React و Next.js."
+          },
+          {
+            "title": "اپ موبایل",
+            "body": "اپلیکیشن اندروید و iOS با Expo و React Native، با یک کدبیس مشترک."
+          },
+          {
+            "title": "اپ دسکتاپ",
+            "body": "نرم‌افزار چندسکویی (ویندوز، مک، لینوکس) با Electron."
+          },
+          {
+            "title": "بک‌اند و API",
+            "body": "API پایدار با Node.js و دیتابیس‌های SQL و NoSQL، آماده‌ی استقرار با Docker."
+          }
+        ]
+      },
+      "projects": {
+        "header": "نمونه‌کارها",
+        "view": "مشاهده",
+        "empty": "پروژه‌ها به‌زودی اینجا اضافه میشن.",
+        "items": [
+          {
+            "title": "نام پروژه اول",
+            "body": "یک جمله درباره‌ی مشکلی که حل شد و نتیجه‌اش."
+          },
+          {
+            "title": "نام پروژه دوم",
+            "body": "یک جمله درباره‌ی مشکلی که حل شد و نتیجه‌اش."
+          },
+          {
+            "title": "نام پروژه سوم",
+            "body": "یک جمله درباره‌ی مشکلی که حل شد و نتیجه‌اش."
+          }
+        ]
+      },
+      "process": {
+        "header": "روند کار",
+        "steps": [
+          {
+            "title": "گفتگو",
+            "body": "هدف، کاربرها و محدودیت‌های پروژه رو با هم مشخص می‌کنیم."
+          },
+          {
+            "title": "برنامه‌ریزی",
+            "body": "فاز‌بندی، زمان‌بندی و قیمت شفاف قبل از شروع کار."
+          },
+          {
+            "title": "ساخت",
+            "body": "توسعه‌ی مرحله‌به‌مرحله، با نسخه‌ی قابل‌مشاهده در هر مرحله."
+          },
+          {
+            "title": "تحویل و پشتیبانی",
+            "body": "استقرار، مستندات و پشتیبانی بعد از تحویل."
+          }
+        ]
+      },
+      "faq": {
+        "header": "سوالات متداول",
+        "items": [
+          {
+            "q": "پروژه‌ها چقدر طول می‌کشن؟",
+            "a": "بسته به اندازه‌ی کار؛ یک سایت ساده چند هفته و یک اپ کامل چند ماه. بعد از گفتگوی اول زمان دقیق‌تری میدم."
+          },
+          {
+            "q": "بعد از تحویل هم پشتیبانی دارید؟",
+            "a": "بله، یک دوره‌ی پشتیبانی بعد از تحویل هست و در صورت نیاز می‌تونیم ادامه‌ش بدیم."
+          },
+          {
+            "q": "روی پروژه‌ی نیمه‌کاره هم کار می‌کنید؟",
+            "a": "بله. ابتدا کد فعلی رو بررسی می‌کنم و بعد با هم تصمیم می‌گیریم ادامه بدیم یا بخش‌هایی رو بازنویسی کنیم."
+          },
+          {
+            "q": "چطور شروع کنیم؟",
+            "a": "از همین پایین پیام بدید و توضیح کوتاهی از پروژه بفرستید."
+          }
+        ]
+      },
+      "contact": {
+        "header": "بیایید با هم کار کنیم",
+        "body": "ایده یا پروژه‌ای دارید؟ یک پیام کوتاه بفرستید؛ معمولاً ظرف یک روز جواب میدم."
       }
     }
   },
@@ -31,7 +117,7 @@
     "navbar": {
       "home": "home",
       "call": "call",
-       "portfolio":"portfolio"
+      "portfolio": "portfolio"
     },
     "home": {
       "hero": {
@@ -50,6 +136,92 @@
       },
       "technologies": {
         "header": "and experience working with over 10 cutting-edge global technologies"
+      },
+      "services": {
+        "header": "What I do",
+        "items": [
+          {
+            "title": "Web apps",
+            "body": "Fast, responsive sites and dashboards built with React and Next.js."
+          },
+          {
+            "title": "Mobile apps",
+            "body": "Android and iOS apps with Expo and React Native from a single codebase."
+          },
+          {
+            "title": "Desktop apps",
+            "body": "Cross-platform software for Windows, macOS and Linux with Electron."
+          },
+          {
+            "title": "Backend & APIs",
+            "body": "Reliable APIs with Node.js and SQL or NoSQL databases, ready to deploy with Docker."
+          }
+        ]
+      },
+      "projects": {
+        "header": "Selected work",
+        "view": "View",
+        "empty": "Projects will be added here soon.",
+        "items": [
+          {
+            "title": "Project one",
+            "body": "One sentence about the problem that was solved and the result."
+          },
+          {
+            "title": "Project two",
+            "body": "One sentence about the problem that was solved and the result."
+          },
+          {
+            "title": "Project three",
+            "body": "One sentence about the problem that was solved and the result."
+          }
+        ]
+      },
+      "process": {
+        "header": "How I work",
+        "steps": [
+          {
+            "title": "Talk",
+            "body": "We define the goal, the users and the constraints together."
+          },
+          {
+            "title": "Plan",
+            "body": "Phases, timeline and a clear price before any work starts."
+          },
+          {
+            "title": "Build",
+            "body": "Step-by-step development, with something you can see at every stage."
+          },
+          {
+            "title": "Deliver & support",
+            "body": "Deployment, documentation and support after handover."
+          }
+        ]
+      },
+      "faq": {
+        "header": "FAQ",
+        "items": [
+          {
+            "q": "How long does a project take?",
+            "a": "It depends on the scope: a simple site takes a few weeks, a full app a few months. I'll give a firmer estimate after our first call."
+          },
+          {
+            "q": "Do you offer support after delivery?",
+            "a": "Yes. There is a support period after handover, and we can extend it if needed."
+          },
+          {
+            "q": "Can you work on an existing project?",
+            "a": "Yes. I review the current code first, then we decide whether to continue or rewrite parts of it."
+          },
+          {
+            "q": "How do we get started?",
+            "a": "Send a message below with a short description of the project."
+          }
+        ]
+      },
+      "contact": {
+        "header": "Let's work together",
+        "body": "Have an idea or a project? Send a short message. I usually reply within a day."
       }
     }
   }
