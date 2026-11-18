@@ -52,7 +52,7 @@ export default function Home() {
   return (
     <Wrapper>
       {/* Hero */}
-      <section className="w-full max-w-[1600px] min-h-screen flex flex-col justify-center items-center text-black dark:text-white">
+      <section className="w-full max-w-[1600px] min-h-screen flex flex-col justify-center items-center text-black dark:text-white ">
         <div className="flex flex-row gap-2 items-center justify-around">
           <div className="flex flex-col justify-center items-center gap-3 text-center z-10 relative">
             <h1 className="font-bold text-5xl">{home?.hero.title}</h1>
@@ -102,7 +102,7 @@ export default function Home() {
               </div>
               <div className="flex-1 p-3 flex flex-col items-start">
                 <h3 className="font-black text-2xl">{reason?.title}</h3>
-                <p className="mt-2 text-sm text-justify">{reason?.body}</p>
+                <p className="mt-2 text-sm text-justify opacity-80">{reason?.body}</p>
               </div>
             </div>
           ))}

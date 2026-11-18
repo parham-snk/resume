@@ -9,7 +9,7 @@ export default function Navbar() {
   const { langPack, language } = useContext(LanguageContext)
 
   return (
-    <div className={`fixed top-0 w-screen h-fit flex flex-row p-5 px-8 justify-start items-center dark:text-white transition-all z-40 ${language == "fa" && "right-0"}`} dir={language == "fa" ? "rtl" : "ltr"}>
+    <div className={`fixed top-0 w-screen h-fit flex flex-row p-5 px-8 justify-start items-center text-black dark:text-white transition-all z-40 ${language == "fa" && "right-0"}`} dir={language == "fa" ? "rtl" : "ltr"}>
       <nav className={`right-0 bg-white/50 backdrop-blur-lg border border-dark-border/20 dark:border-white/20 rounded-3xl w-fit h-fit p-0 px-3 flex flex-row items-center dark:bg-dark-background/50`}>
         <Link to={"/"} className="p-1 px-3 rounded">
           <AiFillInstagram size={28} className="drop-shadow-2xl" />

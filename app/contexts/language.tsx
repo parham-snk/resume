@@ -60,7 +60,9 @@ const LanguageContextProvider = (props: { children: any }) => {
     <LanguageContext.Provider  value={{
       language, setLanguage, langPack
     }}>
-      {props.children}
+      <div className={`w-full h-full  font-eng rtl:font-fa`}>
+        {props.children}
+      </div>
     </LanguageContext.Provider>
   )
 }
