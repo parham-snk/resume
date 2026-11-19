@@ -9,7 +9,7 @@ import {
 
 import type { Route } from "./+types/root";
 import "./app.css";
-import { ThemeProvider } from "./contexts/theme";
+
 import Navbar from "./components/navbar/navbar";
 import { LanguageContextProvider } from "./contexts/language";
 import Lenis from "lenis";
@@ -17,6 +17,7 @@ import { useEffect } from "react";
 import { Canvas } from "@react-three/fiber";
 import Scroll from "./components/scroll/scroll";
 import Cursor from "./components/cursor/cursor";
+import useTheme from "./contexts/theme";
 
 export const links: Route.LinksFunction = () => [
   { rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -33,7 +34,10 @@ export const links: Route.LinksFunction = () => [
 
 export function Layout({ children }: { children: React.ReactNode }) {
 
+  const { isDark, setIsDark } = useTheme(state => state)
+
   useEffect(() => {
+
     const lenis = new Lenis({
       autoRaf: true,
       duration: 1.2,
@@ -41,6 +45,42 @@ export function Layout({ children }: { children: React.ReactNode }) {
 
     return () => lenis.destroy();
   }, []);
+
+
+
+
+
+
+  // theme-state-init
+  // check theme from localStorage
+  useEffect(() => {
+    const theme: "light" | "dark" | null = localStorage.getItem("theme")
+
+    if (theme != "undefined") {
+      if (theme == "dark") return setIsDark(true);
+      setIsDark(false)
+    } else {
+      const media = window.matchMedia('(prefers-color-scheme: dark)');
+      if (media.matches) {
+        setIsDark(true)
+      } else {
+        setIsDark(false)
+      }
+    }
+  }, [])
+
+  useEffect(() => {
+    if (isDark != null) {
+      if (isDark) {
+        localStorage.setItem("theme", "dark")
+        document.body.style.background = "#09090B"
+      } else {
+        localStorage.setItem("theme", "light")
+        document.body.style.background = "white"
+      }
+
+    }
+  }, [isDark])
   return (
     <html lang="en">
       <head>
@@ -49,20 +89,21 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Meta />
         <Links />
       </head>
-      <body className="  ">
+      <body className={isDark ? "dark" : ""}>
         <LanguageContextProvider>
 
 
-          <ThemeProvider >
-            <div className=" antialiased   w-screen flex justify-center items-center max-w-[1600px] relative">
-              <Cursor />
-              <Scroll />
 
-              <Navbar />
-              {children}
-              <ScrollRestoration />
-              <Scripts /></div>
-          </ThemeProvider>
+          <div className=" antialiased   w-screen flex justify-center items-center max-w-[1600px] relative">
+            <Cursor />
+            <Scroll />
+
+            <Navbar />
+            {children}
+            <ScrollRestoration />
+            <Scripts />
+          </div>
+
         </LanguageContextProvider>
       </body>
     </html>

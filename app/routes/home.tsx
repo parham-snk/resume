@@ -1,6 +1,6 @@
 import Wrapper from "~/components/wrapper";
 import type { Route } from "./+types/home";
-import { useContext } from "react";
+import { useContext, useEffect } from "react";
 import { LanguageContext } from "~/contexts/language";
 
 import {
@@ -10,6 +10,9 @@ import {
 import { SiElectron, SiExpo, SiGit, SiMongodb, SiMysql } from "react-icons/si";
 import { DiNodejsSmall, DiPostgresql, DiRedis } from "react-icons/di";
 import { RiNextjsFill, RiTailwindCssFill } from "react-icons/ri";
+
+
+
 
 export function meta({ }: Route.MetaArgs) {
   return [
@@ -39,6 +42,12 @@ const contactLinks = [
 const card = "border border-dark-border/30 dark:border-gray-100/20 rounded-xl";
 
 export default function Home() {
+
+
+
+
+
+
   const language = useContext(LanguageContext)?.langPack;
   const home = language?.home;
 

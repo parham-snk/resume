@@ -1,12 +1,12 @@
 import { useContext } from "react"
 import { Link, NavLink } from "react-router"
-import { ThemeContext } from "~/contexts/theme"
+
 import { AiFillInstagram } from "react-icons/ai"
 import SwitchTheme from "../buttons/ThemeColor"
 import SwitchLanguageBTN from "../buttons/languageColor"
 import { LanguageContext } from "~/contexts/language"
 export default function Navbar() {
-  const { langPack, language } = useContext(LanguageContext)
+  const { langPack, language } = useContext(LanguageContext)!
 
   return (
     <div className={`fixed top-0 w-screen h-fit flex flex-row p-5 px-8 justify-start items-center text-black dark:text-white transition-all z-40 ${language == "fa" && "right-0"}`} dir={language == "fa" ? "rtl" : "ltr"}>
