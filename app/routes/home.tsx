@@ -1,7 +1,6 @@
 import Wrapper from "~/components/wrapper";
 import type { Route } from "./+types/home";
-import { useContext, useEffect } from "react";
-import { LanguageContext } from "~/contexts/language";
+import useLang from "~/contexts/language";
 
 import {
   FaDocker, FaGithub, FaHandshake, FaReact, FaLaptopCode, FaMobileAlt,
@@ -48,7 +47,7 @@ export default function Home() {
 
 
 
-  const language = useContext(LanguageContext)?.langPack;
+  const language = useLang(state=>state.langPack);
   const home = language?.home;
 
   const reasons = [home?.why.optimize, home?.why.optimize, home?.why.optimize];

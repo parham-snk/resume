@@ -1,9 +1,9 @@
 import { useContext } from "react";
 import { MdLanguage } from "react-icons/md";
-import { LanguageContext } from "~/contexts/language";
+import useLang from "~/contexts/language";
 
 export default function SwitchLanguageBTN() {
-  const { language, setLanguage } = useContext(LanguageContext)
+  const { language, setLanguage } = useLang()
   return (
     <div className="group relative w-fit">
 
@@ -30,16 +30,16 @@ export default function SwitchLanguageBTN() {
     group-hover:visible`
         }
       >
-        <div className={`flex w-full ${language=="fa"?"flex-row-reverse":"flex-row"} justify-between p-2
+        <div className={`flex w-full ${language == "fa" ? "flex-row-reverse" : "flex-row"} justify-between p-2
       text-xs text-gray-500 hover:text-black
       dark:text-gray-400 dark:hover:text-white cursor-pointer`} onClick={() => setLanguage("fa")}>
           <span>FA</span>
           <span>فارسی</span>
         </div>
 
-        <div className={`flex w-full ${language=="fa"?"flex-row-reverse":"flex-row"} justify-between p-2
+        <div className={`flex w-full ${language == "fa" ? "flex-row-reverse" : "flex-row"} justify-between p-2
       text-xs text-gray-500 hover:text-black
-      dark:text-gray-400 dark:hover:text-white cursor-pointer`}  onClick={() => setLanguage("eng")}>
+      dark:text-gray-400 dark:hover:text-white cursor-pointer`} onClick={() => setLanguage("eng")}>
           <span>EN</span>
           <span>انگلیسی</span>
         </div>

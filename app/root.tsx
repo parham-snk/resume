@@ -11,7 +11,7 @@ import type { Route } from "./+types/root";
 import "./app.css";
 
 import Navbar from "./components/navbar/navbar";
-import { LanguageContextProvider } from "./contexts/language";
+
 import Lenis from "lenis";
 import { useEffect } from "react";
 import { Canvas } from "@react-three/fiber";
@@ -34,7 +34,7 @@ export const links: Route.LinksFunction = () => [
 
 export function Layout({ children }: { children: React.ReactNode }) {
 
-  const { isDark, setIsDark } = useTheme(state => state)
+  const { isDark, setIsDark } = useTheme()
 
   useEffect(() => {
 
@@ -54,7 +54,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
   // theme-state-init
   // check theme from localStorage
   useEffect(() => {
-    const theme: "light" | "dark" | null = localStorage.getItem("theme")
+    const theme: "light" | "dark" | null | "undefined" | any = localStorage.getItem("theme")!
 
     if (theme != "undefined") {
       if (theme == "dark") return setIsDark(true);
@@ -90,21 +90,21 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Links />
       </head>
       <body className={isDark ? "dark" : ""}>
-        <LanguageContextProvider>
 
 
 
-          <div className=" antialiased   w-screen flex justify-center items-center max-w-[1600px] relative">
-            <Cursor />
-            <Scroll />
 
-            <Navbar />
-            {children}
-            <ScrollRestoration />
-            <Scripts />
-          </div>
+        <div className=" antialiased   w-screen flex justify-center items-center max-w-[1600px] relative">
+          <Cursor />
+          <Scroll />
 
-        </LanguageContextProvider>
+          <Navbar />
+          {children}
+          <ScrollRestoration />
+          <Scripts />
+        </div>
+
+
       </body>
     </html>
   );

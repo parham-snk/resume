@@ -4,9 +4,9 @@ import { Link, NavLink } from "react-router"
 import { AiFillInstagram } from "react-icons/ai"
 import SwitchTheme from "../buttons/ThemeColor"
 import SwitchLanguageBTN from "../buttons/languageColor"
-import { LanguageContext } from "~/contexts/language"
+import useLang from "~/contexts/language"
 export default function Navbar() {
-  const { langPack, language } = useContext(LanguageContext)!
+  const { language ,langPack} = useLang()
 
   return (
     <div className={`fixed top-0 w-screen h-fit flex flex-row p-5 px-8 justify-start items-center text-black dark:text-white transition-all z-40 ${language == "fa" && "right-0"}`} dir={language == "fa" ? "rtl" : "ltr"}>
@@ -16,17 +16,17 @@ export default function Navbar() {
         </Link>
         <NavLink to={"/"} className={({ isActive }) => ` text-md scale-80 transition-all font-bold font-sans rounded-3xl p-2 px-5   
         ${isActive ? "bg-dark-background/80 text-white dark:bg-dark-surface/70" : "dark:text-white bg-transparent"}`} >
-          {langPack.navbar.home}
+          {langPack?.navbar.home}
         </NavLink>
 
         <NavLink to={"/call"} className={({ isActive }) => ` text-md scale-80 transition-all duration-300  font-bold font-sans rounded-3xl p-2 px-5  
          ${isActive ? "bg-dark-background/80 text-white dark:bg-dark-surface/70" : "dark:text-white bg-transparent"}`} >
-          {langPack.navbar.call}
+          {langPack?.navbar.call}
         </NavLink>
 
         <NavLink to={"https://parham-snk.github.io/"} className={({ isActive }) => ` text-md scale-80 transition-all duration-300  font-bold font-sans rounded-3xl p-2 px-5  
          ${isActive ? "bg-dark-background text-white dark:bg-dark-surface" : "dark:text-white bg-transparent"}`} >
-          {langPack.navbar.portfolio}
+          {langPack?.navbar.portfolio}
         </NavLink>
 
 

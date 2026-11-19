@@ -1,12 +1,12 @@
-import { useContext, useEffect } from "react";
+
 import { BsSunFill, BsMoonFill } from "react-icons/bs";
-import { LanguageContext } from "~/contexts/language";
+import useLang from "~/contexts/language";
 import useTheme from "~/contexts/theme";
 
 
 export default function SwitchTheme() {
   const { isDark, setIsDark } = useTheme(state => state)
-  const { language } = useContext(LanguageContext)!
+  const { language } = useLang()
 
   return (
     <div className="flex flex-row p-2 overflow-hidden w-8.5 h-full rounded-full bg-white/50 dark:bg-dark-surface/50 backdrop-blur-xl border border-gray-400 dark:border-white/10  cursor-pointer"
