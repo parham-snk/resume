@@ -1,0 +1,31 @@
+name: "deploy vite to GitHub Page!"
+on: push
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    - uses: actions/checkout@v4
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 22 
+        cache: npm
+    - run : npm ci
+    - run : npm run build 
+    - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+  page:
+    runs-on: ubuntu-latest
+    needs: build
+    enviroment:
+      name: github-pages
+      url: {{steps.deployment.outputs.page-url}}
+
+    steps:
+      - id: deployment
+      uses: actions/delpoy-pages@v4
+      
