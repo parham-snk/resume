@@ -83,12 +83,12 @@ export default function Cursor() {
 
   return (
     <>
-      {/* حلقه‌ی بیرونی: نرم و دنبال‌کننده */}
+      
       <div
         ref={ringRef}
         className="pointer-events-none fixed left-0 top-0 z-50 h-6 w-6 rounded-full border border-black opacity-0 transition-[opacity,background-color,border-color] duration-200 will-change-transform dark:border-white"
       />
-      {/* نقطه‌ی مرکزی: دقیق و بدون تأخیر */}
+      
       <div
         ref={dotRef}
         className="pointer-events-none fixed left-0 top-0 z-50 h-1 w-1 rounded-full bg-black opacity-0 transition-opacity duration-200 will-change-transform dark:bg-white"

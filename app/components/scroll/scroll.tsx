@@ -111,9 +111,9 @@ const Scroll = () => {
 
   return (
     <div
-      className="w-2 h-1/2 fixed top-1/4 right-5 z-40
+      className="w-2 h-1/2 fixed bottom-0 md:top-1/4 right-3  md:right-5 z-40
       bg-white dark:bg-dark-background
-      border border-dark-border/50 rounded-full"
+      border border-dark-border/50 rounded-full scale-80 md:scale-100 "
     >
       <div
         className="w-full bg-dark-border dark:bg-white rounded-full"

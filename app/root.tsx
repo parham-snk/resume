@@ -18,6 +18,7 @@ import { Canvas } from "@react-three/fiber";
 import Scroll from "./components/scroll/scroll";
 import Cursor from "./components/cursor/cursor";
 import useTheme from "./contexts/theme";
+import useLang from "./contexts/language";
 
 export const links: Route.LinksFunction = () => [
   { rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -35,7 +36,24 @@ export const links: Route.LinksFunction = () => [
 export function Layout({ children }: { children: React.ReactNode }) {
 
   const { isDark, setIsDark } = useTheme()
-
+  const { setLanguage } = useLang()
+  function getLang(): "fa" | "eng" {
+    const localS = localStorage.getItem("language")
+    if (localS && localS == "fa") {
+      return "fa"
+    } else if (localS && localS == "eng") {
+      return "eng"
+    } else if (navigator.language.split("-")[0] == "en") {
+      return "eng"
+    } else if (navigator.language.split("-")[0] == "fa") {
+      return "fa"
+    } else {
+      return "eng"
+    }
+  }
+  useEffect(() => {
+    setLanguage(getLang())
+  }, [])
   useEffect(() => {
 
     const lenis = new Lenis({

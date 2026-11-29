@@ -20,17 +20,25 @@ export default function SwitchLanguageBTN() {
 
       <div
         className={
-          `absolute ${language == "fa" ? "right-0" : "left-0"} top-full z-50 mt-2
-    w-32 overflow-hidden rounded-xl border
+          `absolute  ${language == "fa" ? "right-0" : "left-0"} top-full z-50 mt-2 -translate-x-15 rtl:translate-x-15
+    w-32 overflow-hidden rounded-xl border 
     border-gray-400 dark:border-white/10
     bg-white dark:bg-dark-surface
     max-h-0 opacity-0 invisible
     transition-all duration-300
-    group-hover:max-h-24 group-hover:opacity-100
-    group-hover:visible`
+    group-hover:max-h-24 
+    group-hover:opacity-100
+    group-hover:visible
+    group-focus-within:visible
+    group-focus-within:opacity-100
+    group-focus-within:max-h-24 
+
+
+    `
         }
       >
         <div className={`flex w-full ${language == "fa" ? "flex-row-reverse" : "flex-row"} justify-between p-2
+        
       text-xs text-gray-500 hover:text-black
       dark:text-gray-400 dark:hover:text-white cursor-pointer`} onClick={() => setLanguage("fa")}>
           <span>FA</span>

@@ -4,7 +4,7 @@ import { create } from "zustand";
 
 
 interface ILanguageContext {
-  language: "fa" | "eng" ,
+  language: "fa" | "eng",
   setLanguage: (lang: "fa" | "eng") => void,
   langPack: typeof LANGUAGE.eng | null
 
@@ -18,17 +18,26 @@ interface ILanguageContext {
 
 
 
-const useLang = create<ILanguageContext>(set => ({
-  language: "eng",
-  langPack: LANGUAGE.eng,
 
-  setLanguage: (val) => (
-    set(() => ({
-      langPack: val == "eng" ? LANGUAGE.eng : LANGUAGE.fa,
-      language: val
-    }))
-  )
-}))
+const useLang = create<ILanguageContext>(set => {
+
+  return {
+    language: "eng",
+    langPack: LANGUAGE.eng,
+
+    setLanguage: (val) => (
+      set(() => {
+        localStorage.setItem("language", val)
+
+        return {
+          langPack: val == "eng" ? LANGUAGE.eng : LANGUAGE.fa,
+          language: val
+        }
+      })
+    )
+  }
+
+})
 
 
 

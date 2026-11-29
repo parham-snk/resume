@@ -47,7 +47,7 @@ export default function Home() {
 
 
 
-  const language = useLang(state=>state.langPack);
+  const language = useLang(state => state.langPack);
   const home = language?.home;
 
   const reasons = [home?.why.optimize, home?.why.optimize, home?.why.optimize];
@@ -60,23 +60,23 @@ export default function Home() {
   return (
     <Wrapper>
       {/* Hero */}
-      <section className="w-full max-w-[1600px] min-h-screen flex flex-col justify-center items-center text-black dark:text-white ">
-        <div className="flex flex-row gap-2 items-center justify-around">
-          <div className="flex flex-col justify-center items-center gap-3 text-center z-10 relative">
+      <section className="w-full max-w-[1600px] min-h-screen flex flex-col justify-center items-center text-black dark:text-white scale-70 md:scale-100 perspective-dramatic md:perspective-none">
+        <div className="flex flex-row gap-2 items-center justify-around perspective-dramatic md:perspective-none">
+          <div className="flex flex-col justify-center items-center gap-3 text-center z-10 relative -rotate-y-8 md:-rotate-y-0">
             <h1 className="font-bold text-5xl">{home?.hero.title}</h1>
             <h1 className="text-3xl mb-5">{home?.hero.name}</h1>
             {language?.lang === "fa" && <p>{home?.hero.coder}</p>}
             <h1 className="text-xl font-medium">{home?.hero.skills}</h1>
             {language?.lang === "eng" && <p>{home?.hero.coder}</p>}
           </div>
-          <img src="/avatar.png" alt="" className="h-120 absolute -ml-100 moz rtl:-ml-110 z-0 [@supports(-moz-appearance:none)]:left-[52%]" />
+          <img src="/avatar.png" alt="" className="h-120 absolute -ml-100 moz rtl:-ml-110 z-0 [@supports(-moz-appearance:none)]:left-[52%] rotate-y-5 md:rotate-y-0" />
         </div>
 
-        <div className="flex flex-row items-center gap-2 mt-8">
-          <a href="#why" className="p-2 px-5 rounded-full border border-dark-border cursor-pointer scale-80 font-light">
+        <div className="flex flex-row items-center gap-2 mt-8 -rotate-y-8 md:rotate-y-0">
+          <a href="#why" className="p-2 px-5 rounded-full border border-dark-border cursor-pointer scale-80 font-light -rotate-y-12 ">
             {home?.hero.whyme}
           </a>
-          <a href="#call" className="p-2 px-8 rounded-full border border-dark-border bg-dark-border text-white cursor-pointer">
+          <a href="#call" className="p-2 px-8 rounded-full border border-dark-border bg-dark-border text-white cursor-pointer ">
             {home?.hero.call}
           </a>
         </div>
@@ -119,7 +119,7 @@ export default function Home() {
 
       {/* Technologies */}
       <section className="w-full flex flex-col justify-center items-center text-black dark:text-white">
-        <h2 className="w-full pt-20 text-center text-2xl">{home?.technologies.header}</h2>
+        <h2 className="w-full pt-20 text-center  md:text-2xl">{home?.technologies.header}</h2>
         <div className="w-full flex justify-center items-center py-12">
           <div className="w-full md:w-1/2 flex flex-wrap justify-center items-center gap-10">
             {technologies.map((Icon, index) => (
