@@ -3,10 +3,11 @@ import tailwindcss from "@tailwindcss/vite";
 import { env } from "process";
 import { defineConfig } from "vite";
 
+
 export default defineConfig({
   plugins: [tailwindcss(), reactRouter()],
   resolve: {
     tsconfigPaths: true,
   },
-  base: env.dev ? "/" : "/resume"
+  base: Boolean(env.dev) ? "/" : "/resume"
 });
